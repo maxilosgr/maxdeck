@@ -1,0 +1,18 @@
+MaxDeck Freeware Licence
+
+Copyright (c) 2026 maxilos. All rights reserved.
+
+1. Free to use
+You may install and use MaxDeck free of charge on as many computers as you like, privately and at work. This includes streams, recordings and videos that you earn money with.
+
+2. Sharing
+You may share the unchanged setup file free of charge. You may not sell or rent MaxDeck, publish a changed version of it, or present it as your own work. You may not take it apart to find out how it is made, except where the law allows this in any case.
+
+3. Software of others
+MaxDeck contains and installs software of others, which has licences of its own. They are in the file LICENSES.txt and in the folders "usbip" and "phone" beside the program. Nothing here limits the rights that those licences give you.
+
+4. No warranty
+MaxDeck is provided "as is", without warranty of any kind. The virtual sound cards need the driver usbip-win2, which can, rarely, crash Windows. Save your work before you install it. As far as the law allows, the author is not liable for any damage or loss of data that comes from using MaxDeck, or from not being able to use it.
+
+5. End
+If you do not keep to this licence, your right to use MaxDeck ends.
