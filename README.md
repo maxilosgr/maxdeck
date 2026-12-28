@@ -57,7 +57,7 @@ One table shows who hears what: you, your stream, your friends, or the recording
 ![Four of the skins](images/skins.png)
 
 ### Your phone as a control surface
-Faders, mutes, pads, effects and profiles, on any phone or tablet with Android 7 or later. It connects with a USB cable or over Wi-Fi. The phone is optional.
+Faders, mutes, pads, effects and profiles, on any phone or tablet with Android 7 or later. It connects with a USB cable or over Wi-Fi. The app is optional and sold separately: €0.99, coming soon to Google Play.
 
 ![The phone app: mixer, stream volumes and pads](images/phone.png)
 
@@ -73,9 +73,9 @@ The virtual devices work while MaxDeck is open. You can minimise it.
 
 **You need** Windows 10 version 21H2 or later, or Windows 11, on a 64-bit Intel or AMD computer.
 
-## Install the app on your phone
+## Connect your phone
 
-The phone app is not on Google Play for now. It comes with MaxDeck, so there is nothing else to download. Open the **Phone** page in MaxDeck and choose one of two ways.
+MaxDeck for Windows is free and works without a phone. The Android app is sold separately for €0.99 and is **coming soon to Google Play**. When you have installed it, open the **Phone** page in MaxDeck and choose one of two ways.
 
 ![The Phone page in MaxDeck](images/phone-page.png)
 
@@ -83,24 +83,16 @@ The phone app is not on Google Play for now. It comes with MaxDeck, so there is 
 
 1. Connect the phone to the same network as the computer.
 2. In MaxDeck, click **Show the code**. If Windows asks about the firewall, allow MaxDeck in private networks.
-3. Scan the code with the **camera of the phone** and open the page.
-4. Tap **Download for Android** and open the file.
-5. Android asks whether the browser may install apps. Tap **Settings**, allow it, go back and tap **Install**. If Play Protect does not know the app, choose **More details**, then **Install anyway**.
-6. Open MaxDeck on the phone, tap **Scan the code** and scan the same code again.
-
-You can then take the permission away from the browser again.
+3. Open the app on the phone, tap **Scan the code** and scan it.
 
 ### With a USB cable
 
 1. On the phone, open **Settings → About phone** and tap **Build number** seven times. On Xiaomi phones, tap the **OS version** or **MIUI version** instead.
-2. Open **Developer options** and switch on **USB debugging**. On Xiaomi phones, switch on **Install via USB** too.
+2. Open **Developer options** and switch on **USB debugging**.
 3. Connect the cable, and allow this computer on the phone.
-4. In MaxDeck, click **Connect** next to the phone. MaxDeck installs the app and connects it. No code is needed.
+4. In MaxDeck, click **Connect** next to the phone. No code is needed.
 
 If the phone does not appear, try another cable, because some only charge, or install the USB driver of its manufacturer.
-
-### Updates of the phone app
-With a cable, MaxDeck updates the app when it connects. Over Wi-Fi, repeat the steps above, and the new version replaces the old one.
 
 ## The audio driver
 
@@ -120,7 +112,7 @@ No account, no ads and no telemetry. MaxDeck does not connect to the internet. I
 
 ## Licence
 
-MaxDeck is freeware. You may use it free of charge, also for streams and videos that you earn money with, and share the unchanged setup. See [LICENSE.txt](LICENSE.txt). The source code is not published.
+MaxDeck for Windows is freeware. You may use it free of charge, also for streams and videos that you earn money with, and share the unchanged setup. The app for phones is sold separately. See [LICENSE.txt](LICENSE.txt). The source code is not published.
 
 Software of others in MaxDeck keeps its own licences, which are listed in `LICENSES.txt` in the program's folder. The interface is made with [Slint](https://slint.dev).
 

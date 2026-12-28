@@ -8,6 +8,8 @@ You may install and use MaxDeck free of charge on as many computers as you like,
 2. Sharing
 You may share the unchanged setup file free of charge. You may not sell or rent MaxDeck, publish a changed version of it, or present it as your own work. You may not take it apart to find out how it is made, except where the law allows this in any case.
 
+The MaxDeck app for phones is sold separately on Google Play and is not covered by this licence.
+
 3. Software of others
 MaxDeck contains and installs software of others, which has licences of its own. They are in the file LICENSES.txt and in the folders "usbip" and "phone" beside the program. Nothing here limits the rights that those licences give you.
 
